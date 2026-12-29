@@ -5,716 +5,32 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Funded Research Master's Guide — Ecology &amp; Life Sciences (Fall 2028)</title>
   <meta name="description" content="213 verified, funded thesis-based Master's programs worldwide audited against Hamilton College transcript prerequisites and official GRE General/Subject policies for Fall 2028 entry." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --bg: #f8f6f1;
-      --surface: #ffffff;
-      --surface-subtle: #f2efe8;
-      --ink: #1a241e;
-      --ink-muted: #526158;
-      --ink-light: #718077;
-      --border: #e3ded4;
-      --border-strong: #cfc8ba;
-      --forest: #1b4332;
-      --forest-hover: #143326;
-      --moss: #2d6a4f;
-      --sage-bg: #eaf4ee;
-      --sage-text: #1b5e3c;
-      --teal-bg: #e6f4f7;
-      --teal-text: #115e6e;
-      --slate-bg: #eef1f5;
-      --slate-text: #334155;
-      --amber-bg: #fef3c7;
-      --amber-text: #92400e;
-      --rose-bg: #fee2e2;
-      --rose-text: #991b1b;
-      --purple-bg: #f3e8ff;
-      --purple-text: #6b21a8;
-      --star: #d97706;
-      --shadow-sm: 0 1px 2px rgba(26, 36, 30, 0.05);
-      --shadow-md: 0 6px 20px rgba(26, 36, 30, 0.07);
-      --radius: 12px;
-      --radius-sm: 8px;
-    }
-
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.55;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    /* Hero */
-    .hero {
-      background: linear-gradient(135deg, #122c21 0%, #1b4332 52%, #245741 100%);
-      color: #f8f6f1;
-      padding: 2.75rem 1.25rem 2.25rem;
-      position: relative;
-      overflow: hidden;
-    }
-    .hero::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(circle at 85% 15%, rgba(149, 213, 178, 0.14), transparent 48%),
-                  radial-gradient(circle at 12% 90%, rgba(116, 198, 157, 0.10), transparent 45%);
-      pointer-events: none;
-    }
-    .hero-inner {
-      max-width: 1240px;
-      margin: 0 auto;
-      position: relative;
-      z-index: 1;
-    }
-    .hero-kicker {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.76rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: #b7e4c7;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(183, 228, 199, 0.25);
-      padding: 0.3rem 0.75rem;
-      border-radius: 999px;
-      margin-bottom: 0.9rem;
-    }
-    .hero h1 {
-      font-family: 'Fraunces', Georgia, serif;
-      font-size: clamp(1.85rem, 3.8vw, 2.85rem);
-      font-weight: 600;
-      line-height: 1.12;
-      margin: 0 0 0.7rem;
-      letter-spacing: -0.02em;
-    }
-    .hero-sub {
-      max-width: 840px;
-      font-size: 1.01rem;
-      color: #dcece2;
-      margin: 0 0 1.4rem;
-    }
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.7rem;
-      margin-bottom: 1.75rem;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      font-family: inherit;
-      font-size: 0.88rem;
-      font-weight: 600;
-      padding: 0.6rem 1.05rem;
-      border-radius: 9px;
-      border: 1px solid transparent;
-      cursor: pointer;
-      text-decoration: none;
-      transition: all 0.15s ease;
-    }
-    .btn-primary {
-      background: #f8f6f1;
-      color: var(--forest);
-    }
-    .btn-primary:hover {
-      background: #ffffff;
-      transform: translateY(-1px);
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
-    }
-    .btn-ghost {
-      background: rgba(255, 255, 255, 0.1);
-      color: #f8f6f1;
-      border-color: rgba(255, 255, 255, 0.25);
-    }
-    .btn-ghost:hover {
-      background: rgba(255, 255, 255, 0.18);
-    }
-    .btn-outline {
-      background: var(--surface);
-      color: var(--ink);
-      border-color: var(--border-strong);
-    }
-    .btn-outline:hover {
-      background: var(--surface-subtle);
-      border-color: var(--forest);
-    }
-    .btn-sm {
-      padding: 0.42rem 0.75rem;
-      font-size: 0.8rem;
-      border-radius: 7px;
-    }
-
-    .stats-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-      gap: 0.7rem;
-    }
-    .stat-card {
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      border-radius: 10px;
-      padding: 0.82rem 0.95rem;
-      backdrop-filter: blur(6px);
-    }
-    .stat-num {
-      font-family: 'Fraunces', Georgia, serif;
-      font-size: 1.55rem;
-      font-weight: 600;
-      line-height: 1.1;
-      color: #ffffff;
-    }
-    .stat-label {
-      font-size: 0.76rem;
-      color: #c8e6d5;
-      margin-top: 0.2rem;
-    }
-
-    /* Main Layout */
-    .container {
-      max-width: 1240px;
-      margin: 0 auto;
-      padding: 1.25rem;
-    }
-
-    /* Filter Panel */
-    .controls-wrap {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.1rem;
-      box-shadow: var(--shadow-sm);
-      margin-bottom: 1.25rem;
-    }
-    .search-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.65rem;
-      margin-bottom: 0.85rem;
-    }
-    .search-box {
-      flex: 1 1 280px;
-      position: relative;
-    }
-    .search-box svg {
-      position: absolute;
-      left: 0.85rem;
-      top: 50%;
-      transform: translateY(-50%);
-      color: var(--ink-light);
-      pointer-events: none;
-    }
-    .search-box input {
-      width: 100%;
-      padding: 0.68rem 0.9rem 0.68rem 2.55rem;
-      font-family: inherit;
-      font-size: 0.94rem;
-      color: var(--ink);
-      background: var(--bg);
-      border: 1px solid var(--border-strong);
-      border-radius: 9px;
-      outline: none;
-      transition: border-color 0.15s, box-shadow 0.15s;
-    }
-    .search-box input:focus {
-      border-color: var(--moss);
-      background: #fff;
-      box-shadow: 0 0 0 3px rgba(45, 106, 79, 0.12);
-    }
-
-    .filters-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
-      gap: 0.6rem;
-    }
-    .filter-group label {
-      display: block;
-      font-size: 0.72rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--ink-muted);
-      margin-bottom: 0.25rem;
-    }
-    .filter-group select {
-      width: 100%;
-      padding: 0.5rem 0.65rem;
-      font-family: inherit;
-      font-size: 0.84rem;
-      color: var(--ink);
-      background: var(--bg);
-      border: 1px solid var(--border-strong);
-      border-radius: 8px;
-      outline: none;
-      cursor: pointer;
-    }
-    .filter-group select:focus {
-      border-color: var(--moss);
-      background: #fff;
-    }
-
-    .toolbar-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      margin-top: 0.9rem;
-      padding-top: 0.85rem;
-      border-top: 1px solid var(--border);
-    }
-    .results-meta {
-      font-size: 0.88rem;
-      color: var(--ink-muted);
-    }
-    .results-meta strong { color: var(--ink); }
-    .toolbar-actions {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.5rem;
-    }
-    .pill-toggle {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-      font-family: inherit;
-      font-size: 0.82rem;
-      font-weight: 600;
-      padding: 0.42rem 0.78rem;
-      border-radius: 999px;
-      border: 1px solid var(--border-strong);
-      background: var(--surface);
-      color: var(--ink-muted);
-      cursor: pointer;
-      transition: all 0.15s;
-    }
-    .pill-toggle:hover { border-color: var(--forest); color: var(--ink); }
-    .pill-toggle.active {
-      background: #fef3c7;
-      border-color: #f59e0b;
-      color: #92400e;
-    }
-    .view-switch {
-      display: inline-flex;
-      border: 1px solid var(--border-strong);
-      border-radius: 8px;
-      overflow: hidden;
-    }
-    .view-switch button {
-      border: none;
-      background: var(--surface);
-      color: var(--ink-muted);
-      padding: 0.4rem 0.72rem;
-      font-family: inherit;
-      font-size: 0.8rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .view-switch button.active {
-      background: var(--forest);
-      color: #fff;
-    }
-
-    /* Quick Region Chips */
-    .region-chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.45rem;
-      margin-bottom: 1rem;
-    }
-    .chip {
-      font-family: inherit;
-      font-size: 0.8rem;
-      font-weight: 500;
-      padding: 0.38rem 0.75rem;
-      border-radius: 999px;
-      border: 1px solid var(--border-strong);
-      background: var(--surface);
-      color: var(--ink-muted);
-      cursor: pointer;
-      transition: all 0.15s;
-    }
-    .chip:hover { border-color: var(--moss); color: var(--ink); }
-    .chip.active {
-      background: var(--forest);
-      border-color: var(--forest);
-      color: #fff;
-    }
-
-    /* Cards Grid */
-    .cards-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(375px, 1fr));
-      gap: 1rem;
-    }
-    @media (max-width: 440px) {
-      .cards-grid { grid-template-columns: 1fr; }
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.15rem 1.2rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.7rem;
-      box-shadow: var(--shadow-sm);
-      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
-    }
-    .card:hover {
-      transform: translateY(-2px);
-      box-shadow: var(--shadow-md);
-      border-color: var(--border-strong);
-    }
-    .card-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 0.6rem;
-    }
-    .card-title-block { min-width: 0; }
-    .card-inst {
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: var(--moss);
-      margin-bottom: 0.15rem;
-    }
-    .card-title {
-      font-family: 'Fraunces', Georgia, serif;
-      font-size: 1.12rem;
-      font-weight: 600;
-      line-height: 1.25;
-      margin: 0;
-      color: var(--ink);
-    }
-    .card-loc {
-      font-size: 0.8rem;
-      color: var(--ink-light);
-      margin-top: 0.2rem;
-    }
-    .star-btn {
-      flex-shrink: 0;
-      width: 34px;
-      height: 34px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--ink-light);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      transition: all 0.15s;
-    }
-    .star-btn:hover { border-color: #f59e0b; color: var(--star); }
-    .star-btn.starred {
-      background: #fef3c7;
-      border-color: #f59e0b;
-      color: var(--star);
-    }
-
-    .badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.35rem;
-    }
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      font-size: 0.71rem;
-      font-weight: 600;
-      padding: 0.22rem 0.55rem;
-      border-radius: 6px;
-      line-height: 1.2;
-    }
-    .badge-a1 { background: var(--sage-bg); color: var(--sage-text); }
-    .badge-a2 { background: var(--teal-bg); color: var(--teal-text); }
-    .badge-b  { background: var(--slate-bg); color: var(--slate-text); }
-    .badge-direct { background: #dcfce7; color: #166534; }
-    .badge-caveat { background: var(--amber-bg); color: var(--amber-text); }
-    .badge-level  { background: var(--rose-bg); color: var(--rose-text); }
-    .badge-sel    { background: var(--surface-subtle); color: var(--ink-muted); }
-    .badge-sub    { background: var(--purple-bg); color: var(--purple-text); }
-    .badge-gre-none { background: #e0f2fe; color: #075985; }
-    .badge-gre-opt  { background: var(--slate-bg); color: var(--slate-text); }
-    .badge-gre-req  { background: var(--rose-bg); color: var(--rose-text); }
-    .badge-gre-unk  { background: var(--amber-bg); color: var(--amber-text); }
-
-    .card-body {
-      display: flex;
-      flex-direction: column;
-      gap: 0.52rem;
-      font-size: 0.845rem;
-      color: var(--ink-muted);
-      flex: 1;
-    }
-    .card-field strong {
-      color: var(--ink);
-      font-weight: 600;
-    }
-    .card-subbox {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 0.55rem 0.7rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.3rem;
-      font-size: 0.815rem;
-    }
-    .transfer-note {
-      font-size: 0.76rem;
-      color: var(--ink-light);
-      line-height: 1.4;
-      border-top: 1px dashed var(--border);
-      padding-top: 0.3rem;
-      margin-top: 0.15rem;
-    }
-    .missing-pill {
-      color: #991b1b;
-      font-weight: 600;
-    }
-    .verified-date {
-      font-size: 0.74rem;
-      color: var(--ink-light);
-    }
-    .card-footer {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.5rem;
-      padding-top: 0.7rem;
-      border-top: 1px solid var(--border);
-      margin-top: auto;
-    }
-    .card-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.4rem;
-    }
-    .link-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.3rem;
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 0.36rem 0.65rem;
-      border-radius: 7px;
-      text-decoration: none;
-      transition: all 0.15s;
-    }
-    .link-primary {
-      background: var(--forest);
-      color: #fff;
-    }
-    .link-primary:hover { background: var(--forest-hover); }
-    .link-secondary {
-      background: var(--surface-subtle);
-      color: var(--ink);
-      border: 1px solid var(--border);
-    }
-    .link-secondary:hover { border-color: var(--forest); color: var(--forest); }
-    .deg-tag {
-      font-size: 0.73rem;
-      font-weight: 600;
-      color: var(--ink-light);
-    }
-
-    /* Table View */
-    .table-wrap {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow-x: auto;
-      box-shadow: var(--shadow-sm);
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.83rem;
-    }
-    th {
-      text-align: left;
-      padding: 0.75rem 0.8rem;
-      background: var(--surface-subtle);
-      color: var(--ink-muted);
-      font-size: 0.72rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      border-bottom: 1px solid var(--border-strong);
-      white-space: nowrap;
-    }
-    td {
-      padding: 0.7rem 0.8rem;
-      border-bottom: 1px solid var(--border);
-      vertical-align: top;
-    }
-    tr:hover td { background: #faf9f6; }
-
-    /* Empty State */
-    .empty-state {
-      text-align: center;
-      padding: 3.5rem 1.5rem;
-      background: var(--surface);
-      border: 1px dashed var(--border-strong);
-      border-radius: var(--radius);
-      color: var(--ink-muted);
-    }
-    .empty-state h3 {
-      font-family: 'Fraunces', Georgia, serif;
-      color: var(--ink);
-      margin: 0 0 0.4rem;
-    }
-
-    /* Modal */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(18, 44, 33, 0.55);
-      backdrop-filter: blur(3px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 1rem;
-      z-index: 1000;
-    }
-    .modal-backdrop.open { display: flex; }
-    .modal {
-      background: var(--surface);
-      border-radius: 14px;
-      max-width: 820px;
-      width: 100%;
-      max-height: 88vh;
-      overflow-y: auto;
-      padding: 1.5rem 1.65rem;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
-    }
-    .modal-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 1rem;
-      padding-bottom: 0.75rem;
-      border-bottom: 1px solid var(--border);
-    }
-    .modal-header h2 {
-      font-family: 'Fraunces', Georgia, serif;
-      font-size: 1.35rem;
-      margin: 0;
-      color: var(--forest);
-    }
-    .close-btn {
-      border: none;
-      background: var(--surface-subtle);
-      width: 32px;
-      height: 32px;
-      border-radius: 8px;
-      font-size: 1.2rem;
-      cursor: pointer;
-      color: var(--ink);
-    }
-    .modal h3 {
-      font-size: 0.98rem;
-      color: var(--forest);
-      margin: 1.2rem 0 0.4rem;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 0.25rem;
-    }
-    .modal p, .modal li {
-      font-size: 0.88rem;
-      color: var(--ink-muted);
-    }
-    .modal ul { padding-left: 1.2rem; margin: 0.3rem 0; }
-    .modal li { margin-bottom: 0.35rem; }
-    .playbook-callout {
-      background: var(--amber-bg);
-      color: var(--amber-text);
-      border: 1px solid #f59e0b;
-      border-radius: 8px;
-      padding: 0.65rem 0.85rem;
-      font-size: 0.84rem;
-      margin: 0.5rem 0;
-    }
-    .playbook-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 0.6rem;
-      margin: 0.6rem 0;
-    }
-    .playbook-box {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 0.65rem 0.8rem;
-      font-size: 0.82rem;
-    }
-    .playbook-box strong {
-      display: block;
-      color: var(--forest);
-      margin-bottom: 0.2rem;
-    }
-
-    footer {
-      max-width: 1240px;
-      margin: 2rem auto 3rem;
-      padding: 1.25rem;
-      text-align: center;
-      font-size: 0.82rem;
-      color: var(--ink-light);
-      border-top: 1px solid var(--border);
-    }
-
-    .toast {
-      position: fixed;
-      bottom: 1.25rem;
-      right: 1.25rem;
-      background: var(--forest);
-      color: #fff;
-      padding: 0.65rem 1rem;
-      border-radius: 9px;
-      font-size: 0.85rem;
-      font-weight: 500;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
-      opacity: 0;
-      transform: translateY(8px);
-      transition: all 0.2s ease;
-      pointer-events: none;
-      z-index: 1100;
-    }
-    .toast.show { opacity: 1; transform: translateY(0); }
-  </style>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b4332'/%3E%3Cpath d='M48 16C30 16 18 28 18 46c18 0 30-12 30-30z' fill='%2395d5b2'/%3E%3Cpath d='M18 46c8-8 16-16 24-24' stroke='%231b4332' stroke-width='3' stroke-linecap='round' fill='none'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
   <header class="hero">
     <div class="hero-inner">
-      <div class="hero-kicker">Worldwide Research Directory • Verified Dec 2026 • Fall 2028 Entry</div>
-      <h1>Funded Research Master's Programs in Ecology &amp; Life Sciences</h1>
-      <p class="hero-sub">
-        An audited directory of <strong>213 thesis-based M.S., M.Sc., M.Res., M.Phil., and Erasmus Mundus</strong> programs in ecological systems, wildlife, marine, and animal research—evaluated against the applicant's Hamilton College transcript (<strong>3.6000 GPA</strong>, verified <code>BIO</code>/<code>ENVST</code>/<code>CHEM 190</code>/<code>MATH 113</code>/<code>PHYS</code>/<code>GEOSC</code>, explicit gap &amp; unverified <code>24/SP</code> transfer flags) and official GRE General &amp; Subject policies for <strong>Fall 2028 entry</strong>.
-      </p>
-      <div class="hero-actions">
-        <a id="pdfDownloadBtn" class="btn btn-primary" href="./Funded_Research_Masters_Ecology_Life_Sciences_Guide.pdf" target="_blank" rel="noopener">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          Download Original 104-Page PDF Guide (Pre-Audit)
-        </a>
-        <button class="btn btn-ghost" id="openGuideBtn" type="button">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
-          Fall 2028 Transcript &amp; GRE Playbook
-        </button>
+      <div class="hero-top-bar">
+        <div class="hero-kicker">Fall 2028 Application Workspace • Hamilton College Profile • Verified 2026-12-29</div>
+        <div class="hero-global-actions">
+          <button class="btn btn-ghost btn-sm" id="openBackupBtn" type="button">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            Backup &amp; Sync
+          </button>
+          <a class="btn btn-primary btn-sm" href="./Funded_Research_Masters_Ecology_Life_Sciences_Guide.pdf" target="_blank" rel="noopener noreferrer">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            104-Page Reference PDF
+          </a>
+        </div>
       </div>
-      <div class="stats-grid">
+
+      <h1>Funded Research Master's Guide: Ecology &amp; Life Sciences</h1>
+      <p class="hero-sub">
+        Your personal Fall 2028 research directory and application tracker across <strong>213 verified, funded thesis M.S., M.Sc., M.Res., M.Phil., and Erasmus Mundus</strong> programs—tailored to your <strong>Hamilton College</strong> record (Environmental Studies major, Biology minor, Chemistry through <strong>Organic Chemistry I</strong>, <strong>3.6000 GPA</strong>, and hands-on ecological systems &amp; animal/life science focus), with explicit flags for unverified <code>24/SP</code> transfer credits and official GRE policies.
+      </p>
+
+      <div class="stats-grid" aria-label="Directory and workspace overview metrics">
         <div class="stat-card">
           <div class="stat-num" id="statTotal">213</div>
           <div class="stat-label">Verified Thesis Programs</div>
@@ -725,659 +41,246 @@
         </div>
         <div class="stat-card">
           <div class="stat-num" id="statModelA">108</div>
-          <div class="stat-label">Guaranteed / Full-Fellowship</div>
+          <div class="stat-label">Model A1/A2 Funded</div>
         </div>
         <div class="stat-card">
           <div class="stat-num" id="statTranscriptFit">113</div>
-          <div class="stat-label">Direct Transcript Fits</div>
+          <div class="stat-label">Direct Transcript Fit</div>
         </div>
         <div class="stat-card">
           <div class="stat-num" id="statNoGre">173</div>
-          <div class="stat-label">No GRE General Required</div>
+          <div class="stat-label">No GRE Required</div>
         </div>
         <div class="stat-card">
           <div class="stat-num" id="statDirect">141</div>
-          <div class="stat-label">Direct Orgo-1 Fits (Legacy)</div>
+          <div class="stat-label">Direct Orgo-1 Fit (Legacy)</div>
         </div>
-        <div class="stat-card">
-          <div class="stat-num" id="statStarred">0</div>
-          <div class="stat-label">Saved to Your Shortlist</div>
+        <div class="stat-card stat-card-accent">
+          <div class="stat-num" id="statShortlisted">0</div>
+          <div class="stat-label">Saved / Shortlisted</div>
+        </div>
+        <div class="stat-card stat-card-accent">
+          <div class="stat-num" id="statInProgress">0</div>
+          <div class="stat-label">In Progress / Submitted</div>
         </div>
       </div>
     </div>
   </header>
 
+  <nav class="workspace-nav" aria-label="Workspace views">
+    <div class="workspace-nav-inner" role="tablist" aria-label="Application workspace tabs">
+      <button class="nav-tab active" id="tabExplore" role="tab" aria-selected="true" aria-controls="viewExplore" data-view="explore" type="button">
+        <span>Explore Programs</span>
+        <span class="tab-pill" id="tabCountExplore">213</span>
+      </button>
+      <button class="nav-tab" id="tabTracker" role="tab" aria-selected="false" aria-controls="viewTracker" data-view="tracker" type="button">
+        <span>My Shortlist &amp; Tracker</span>
+        <span class="tab-pill" id="tabCountTracker">0</span>
+      </button>
+      <button class="nav-tab" id="tabProfile" role="tab" aria-selected="false" aria-controls="viewProfile" data-view="profile" type="button">
+        <span>Profile, Gap Planner &amp; Timeline</span>
+        <span class="tab-pill" id="tabCountProfile">0/8</span>
+      </button>
+    </div>
+  </nav>
+
   <main class="container">
-    <div class="region-chips" id="regionChips" aria-label="Quick region filter"></div>
+    <div id="storageAlertBanner" class="inline-alert inline-alert-warn" role="status" hidden></div>
+    <div id="fetchErrorBanner" class="inline-alert inline-alert-error" role="alert" hidden></div>
 
-    <section class="controls-wrap" aria-label="Search and filters">
-      <div class="search-row">
-        <div class="search-box">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-          <input id="searchInput" type="search" placeholder="Search university, topic, missing prereq (e.g. Statistics, Ecology, Genetics), GRE policy, country, or funding..." autocomplete="off" />
+    <!-- VIEW 1: EXPLORE PROGRAMS -->
+    <section id="viewExplore" class="view-panel active" role="tabpanel" aria-labelledby="tabExplore">
+      <div class="readiness-strip" id="readinessStrip">
+        <div class="readiness-main">
+          <span class="readiness-badge">Fall 2028 Readiness</span>
+          <span class="readiness-text">
+            Hamilton College: <strong>3.6000 GPA</strong> • ES Major / Bio Minor • Orgo I Ceiling (<code>CHEM 190</code>) •
+            <strong class="warn-inline">24/SP Transfers Unverified (4.00 cr)</strong>
+          </span>
         </div>
-        <button class="btn btn-outline btn-sm" id="resetBtn" type="button">Reset Filters</button>
-      </div>
-
-      <div class="filters-grid">
-        <div class="filter-group">
-          <label for="transcriptFitSelect">Transcript Prereq Fit</label>
-          <select id="transcriptFitSelect">
-            <option value="">All Transcript Fit Levels</option>
-            <option value="Direct Transcript Fit">Direct Transcript Fit</option>
-            <option value="Minor Transcript Gap">Minor Transcript Gap</option>
-            <option value="Prerequisite / Leveling Needed">Prerequisite / Leveling Needed</option>
-          </select>
-        </div>
-        <div class="filter-group">
-          <label for="greSelect">GRE General Policy</label>
-          <select id="greSelect">
-            <option value="">All GRE Policies</option>
-            <option value="Not Required / Waived">Not Required / Waived</option>
-            <option value="Not Accepted">Not Accepted</option>
-            <option value="Optional / Recommended">Optional / Recommended</option>
-            <option value="Required">Required</option>
-            <option value="Program-Dependent / Unspecified">Program-Dependent / Unspecified</option>
-          </select>
-        </div>
-        <div class="filter-group">
-          <label for="subfieldSelect">Research Subfield</label>
-          <select id="subfieldSelect"><option value="">All Subfields (7)</option></select>
-        </div>
-        <div class="filter-group">
-          <label for="fundingSelect">Funding Model</label>
-          <select id="fundingSelect">
-            <option value="">All Funding Models</option>
-            <option value="Guaranteed Institutional (Model A1)">Guaranteed Institutional (A1)</option>
-            <option value="Scholarship / Fellowship (Model A2)">Full Scholarship / Fellowship (A2)</option>
-            <option value="Typical TA / RA / Grant (Model B)">Typical TA / RA / Grant (B)</option>
-          </select>
-        </div>
-        <div class="filter-group">
-          <label for="fitSelect">Orgo 1 Ceiling Fit (Legacy)</label>
-          <select id="fitSelect">
-            <option value="">All Orgo-1 Fit Levels</option>
-            <option value="Direct Fit">Direct Fit (No extra chem)</option>
-            <option value="Fit w/ Minor Caveat">Fit w/ Minor Caveat</option>
-            <option value="Conditional / Leveling">Conditional / Leveling</option>
-          </select>
-        </div>
-        <div class="filter-group">
-          <label for="selectivitySelect">Selectivity Tier</label>
-          <select id="selectivitySelect">
-            <option value="">All Tiers</option>
-            <option value="Highly Selective">Highly Selective</option>
-            <option value="Selective Flagship">Selective Flagship</option>
-            <option value="Broad / Accessible Regional">Broad / Accessible Regional</option>
-          </select>
-        </div>
-        <div class="filter-group">
-          <label for="countrySelect">Country</label>
-          <select id="countrySelect"><option value="">All Countries</option></select>
-        </div>
-        <div class="filter-group">
-          <label for="sortSelect">Sort By</label>
-          <select id="sortSelect">
-            <option value="default">Directory Order (Region)</option>
-            <option value="transcript_fit">Direct Transcript Fit First</option>
-            <option value="gre">No GRE Required First</option>
-            <option value="funding">Strongest Funding First</option>
-            <option value="fit">Direct Orgo-1 Fit First (Legacy)</option>
-            <option value="selectivity">Highest Selectivity First</option>
-            <option value="institution">Institution (A → Z)</option>
-          </select>
+        <div class="readiness-actions">
+          <button class="btn btn-outline btn-xs" id="jumpProfileBtn" type="button">Review Transcript &amp; 2027 Gap Plan →</button>
         </div>
       </div>
 
-      <div class="toolbar-row">
-        <div class="results-meta" id="resultsMeta">Loading programs...</div>
-        <div class="toolbar-actions">
-          <button class="pill-toggle" id="starredToggle" type="button">★ Shortlist Only (<span id="starredCountBtn">0</span>)</button>
-          <button class="btn btn-outline btn-sm" id="exportCsvBtn" type="button" title="Export currently shown programs to CSV">Export CSV</button>
-          <div class="view-switch" role="group" aria-label="View mode">
-            <button id="viewCardsBtn" class="active" type="button">Cards</button>
-            <button id="viewTableBtn" type="button">Table</button>
+      <section class="lenses-bar" aria-label="Quick research and fit lenses">
+        <span class="lenses-label">Quick Lenses:</span>
+        <button class="lens-pill" id="lensAnimalFocus" type="button" aria-pressed="false" data-preset="animalFocus">
+          Animal &amp; Hands-On Wildlife/Organismal <span class="lens-count" id="lensCountAnimal">196</span>
+        </button>
+        <button class="lens-pill" id="lensDirectNoGre" type="button" aria-pressed="false" data-preset="directNoGre">
+          Direct Fit + No GRE <span class="lens-count" id="lensCountDirectNoGre">0</span>
+        </button>
+        <button class="lens-pill" id="lensModelA" type="button" aria-pressed="false" data-preset="modelA">
+          Guaranteed / Fellowship (A1 + A2) <span class="lens-count" id="lensCountModelA">108</span>
+        </button>
+        <button class="lens-pill" id="lensShortlisted" type="button" aria-pressed="false" data-preset="shortlisted">
+          ★ Shortlisted Only <span class="lens-count" id="lensCountShortlisted">0</span>
+        </button>
+      </section>
+
+      <div class="region-chips" id="regionChips" aria-label="Quick region filter"></div>
+
+      <section class="controls-wrap" aria-label="Search and multi-facet filters">
+        <div class="search-row">
+          <div class="search-box">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <label for="searchInput" class="sr-only">Search programs</label>
+            <input id="searchInput" type="search" placeholder="Search university, animal/ecology topic, missing prereq (Statistics, Ecology, Genetics), GRE policy, country, PI, or notes..." autocomplete="off" />
+          </div>
+          <button class="btn btn-outline btn-sm" id="resetBtn" type="button">Reset Filters <span id="activeFilterBadge" class="filter-count-pill" hidden>0</span></button>
+        </div>
+
+        <div class="filters-grid">
+          <div class="filter-group">
+            <label for="transcriptFitSelect">Transcript Prereq Fit</label>
+            <select id="transcriptFitSelect">
+              <option value="">All Transcript Fit Levels</option>
+              <option value="Direct Transcript Fit">Direct Transcript Fit</option>
+              <option value="Minor Transcript Gap">Minor Transcript Gap</option>
+              <option value="Prerequisite / Leveling Needed">Prerequisite / Leveling Needed</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="greSelect">GRE General Policy</label>
+            <select id="greSelect">
+              <option value="">All GRE Policies</option>
+              <option value="Not Required / Waived">Not Required / Waived</option>
+              <option value="Not Accepted">Not Accepted</option>
+              <option value="Optional / Recommended">Optional / Recommended</option>
+              <option value="Required">Required</option>
+              <option value="Program-Dependent / Unspecified">Program-Dependent / Unspecified</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="subfieldSelect">Research Subfield</label>
+            <select id="subfieldSelect"><option value="">All Subfields (7)</option></select>
+          </div>
+          <div class="filter-group">
+            <label for="fundingSelect">Funding Model</label>
+            <select id="fundingSelect">
+              <option value="">All Funding Models</option>
+              <option value="Guaranteed Institutional (Model A1)">Guaranteed Institutional (A1)</option>
+              <option value="Scholarship / Fellowship (Model A2)">Scholarship / Fellowship (A2)</option>
+              <option value="Typical TA / RA / Grant (Model B)">Typical TA / RA / Grant (B)</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="fitSelect">Orgo-1 Fit (Legacy)</label>
+            <select id="fitSelect">
+              <option value="">All Orgo-1 Fit Levels</option>
+              <option value="Direct Fit">Direct Fit</option>
+              <option value="Fit w/ Minor Caveat">Fit w/ Minor Caveat</option>
+              <option value="Conditional / Leveling">Conditional / Leveling</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="selectivitySelect">Selectivity Tier</label>
+            <select id="selectivitySelect">
+              <option value="">All Tiers</option>
+              <option value="Highly Selective">Highly Selective</option>
+              <option value="Selective Flagship">Selective Flagship</option>
+              <option value="Broad / Accessible Regional">Broad / Accessible Regional</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="countrySelect">Country</label>
+            <select id="countrySelect"><option value="">All Countries</option></select>
+          </div>
+          <div class="filter-group">
+            <label for="pipelineStatusSelect">Pipeline Status</label>
+            <select id="pipelineStatusSelect">
+              <option value="">All Programs</option>
+              <option value="__tracked__">Shortlisted / Tracked Only</option>
+              <option value="__untracked__">Not Yet Tracked</option>
+              <option value="Not Started">Not Started</option>
+              <option value="Researching">Researching</option>
+              <option value="PI Outreach">PI Outreach</option>
+              <option value="In Progress">In Progress</option>
+              <option value="Submitted">Submitted</option>
+              <option value="Interview / Waitlist">Interview / Waitlist</option>
+              <option value="Offer / Decision">Offer / Decision</option>
+              <option value="Archived">Archived</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="sortSelect">Sort By</label>
+            <select id="sortSelect">
+              <option value="default">Directory Order (Region)</option>
+              <option value="shortlist_tier">Shortlist Tier Priority</option>
+              <option value="transcript_fit">Direct Transcript Fit First</option>
+              <option value="gre">No GRE Required First</option>
+              <option value="funding">Strongest Funding First</option>
+              <option value="fit">Direct Orgo-1 Fit First (Legacy)</option>
+              <option value="selectivity">Highest Selectivity First</option>
+              <option value="institution">Institution (A → Z)</option>
+            </select>
           </div>
         </div>
-      </div>
+
+        <div class="toolbar-row">
+          <div class="results-meta" id="resultsMeta">Loading programs...</div>
+          <div class="toolbar-actions">
+            <button class="btn btn-outline btn-sm" id="exportCsvBtn" type="button" title="Export currently shown programs to CSV">Export CSV</button>
+            <div class="view-switch" role="group" aria-label="Results layout">
+              <button id="viewCardsBtn" class="active" type="button" aria-pressed="true">Cards</button>
+              <button id="viewTableBtn" type="button" aria-pressed="false">Table</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="resultsContainer" aria-live="polite"></section>
     </section>
 
-    <section id="resultsContainer" aria-live="polite"></section>
+    <!-- VIEW 2: MY SHORTLIST & TRACKER -->
+    <section id="viewTracker" class="view-panel" role="tabpanel" aria-labelledby="tabTracker" hidden>
+      <div id="trackerContainer"></div>
+    </section>
+
+    <!-- VIEW 3: PROFILE, GAP PLANNER & TIMELINE -->
+    <section id="viewProfile" class="view-panel" role="tabpanel" aria-labelledby="tabProfile" hidden>
+      <div id="profileContainer"></div>
+    </section>
   </main>
 
   <footer>
     <p>
       Hands-on ecological, wildlife, marine, entomology &amp; organismal research master's programs only (policy &amp; coursework-only degrees excluded).<br />
-      Transcript prerequisites and GRE policies verified online on <strong>2026-12-29</strong> for <strong>Fall 2028 entry</strong> — always confirm current-cycle requirements via each program's official link.
+      Verified dataset snapshot: <strong>2026-12-29</strong> for <strong>Fall 2028 entry</strong> — always confirm current-cycle deadlines and prerequisites on each official program page. Local workspace edits are saved privately in your browser (<code>localStorage</code>) with JSON/CSV export.
     </p>
   </footer>
 
-  <!-- Playbook Modal -->
-  <div class="modal-backdrop" id="guideModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal">
+  <!-- Program Detail & Application Workspace Modal -->
+  <div class="modal-backdrop" id="programModal" role="dialog" aria-modal="true" aria-labelledby="programModalTitle" hidden>
+    <div class="modal modal-wide">
       <div class="modal-header">
-        <h2 id="modalTitle">Fall 2028 Application Playbook (From Dec 2026)</h2>
-        <button class="close-btn" id="closeGuideBtn" type="button" aria-label="Close">&times;</button>
-      </div>
-
-      <h3>1. Hamilton College Transcript Audit (Cumulative GPA: 3.6000)</h3>
-      <p>
-        Evaluated across <strong>24.25 total earned units</strong> (20.25 Hamilton units, 19.25 GPA units, 69.3000 quality points, Dean's List 21/FA, 22/SP, 23/SP) plus 4.00 <code>24/SP</code> transfer units.
-        Across all 213 programs: <strong id="pbDirectCount">113 Direct Transcript Fit</strong>, <strong id="pbMinorCount">61 Minor Transcript Gap</strong>, and <strong id="pbLevelCount">39 Prerequisite / Leveling Needed</strong>.
-      </p>
-      <div class="playbook-grid">
-        <div class="playbook-box">
-          <strong>Verified Science &amp; Math Coursework</strong>
-          <ul>
-            <li><strong>Biology &amp; Marine (4.25 + 1.00 units):</strong> <code>BIO 100J</code> (Our Blue Plan, B+), <code>GEOSC 112</code> (Marine Environment, A), <code>BIO 222</code> (Human Anatomy, A+), <code>BIO 311W</code> (Evolution, A), <code>BIO 331</code> (Vertebrate Physiology, B+), <code>BIO 298</code> (Biology Research, 0.25 cr, A).</li>
-            <li><strong>Environmental Studies (5.00 units):</strong> <code>ENVST 110</code> (A-), <code>ENVST 206</code> (A-), <code>ENVST 212</code> (Climate Change, A-), <code>ENVST 234</code> (Env. Justice, A-), <code>ENVST 266</code> (Global Env., B+).</li>
-            <li><strong>Chemistry, Math &amp; Physics:</strong> <code>CHEM 120</code> (Principles of Chem, B+), <code>CHEM 190</code> (Organic Chem I, B+), <code>MATH 113</code> (Calculus I, A), <code>PHYS 100</code> (Survey of Physics I, <em>CR / ungraded</em>), <code>PHYS 105</code> (Survey of Physics II, A).</li>
-          </ul>
+        <div>
+          <div class="modal-kicker" id="programModalInst">Institution</div>
+          <h2 id="programModalTitle">Program Details &amp; Workspace</h2>
         </div>
-        <div class="playbook-box">
-          <strong>Most Common Transcript Gaps Across 213 Programs</strong>
-          <ul>
-            <li><strong>General Ecology:</strong> Flagged on 45+ programs (no standalone Ecology course verified on transcript).</li>
-            <li><strong>Statistics / Biostatistics:</strong> Flagged on 44+ programs (#1 quantitative gap for US/Canadian admissions).</li>
-            <li><strong>Genetics (18) &amp; Honours/Thesis Equivalency (18):</strong> <code>BIO 298</code> is only 0.25 cr; European/Canadian/Australian M.Sc./M.Phil. tracks often examine research thesis depth.</li>
-            <li><strong>Other recurring gaps:</strong> Biochemistry (14), General Chemistry II (11), Cell/Molecular Biology (8), Botany/Microbiology (7), 2-Semester Intro Biology sequence (5), Organic Chemistry II (3), Calculus II (3), GIS / Spatial Analysis.</li>
-          </ul>
-        </div>
+        <button class="close-btn" id="closeProgramModalBtn" type="button" aria-label="Close program details">&times;</button>
       </div>
-      <div class="playbook-callout">
-        <strong>Critical Unverified Transfer Warning (24/SP):</strong> Your 4.00 transfer credits — <code>ENVST 999</code> (0.75), <code>ENVST 998</code> (1.00), <code>BIO 999</code> (0.75), and <code>OTHER 999</code> (1.50) — appear without course titles or syllabi and MUST be treated as <strong>unverified/unknown</strong>. Never assume they satisfy Ecology, Statistics, General Biology II, General Chemistry II, Genetics, or GIS. Also note <code>PHYS 100</code> is recorded as <code>CR</code> (no letter grade) and <code>BIO 298</code> is <code>0.25</code> unit.
-      </div>
-
-      <h3>2. 2027 Prerequisite Remediation &amp; Transfer Syllabus Plan (Jan–Aug 2027)</h3>
-      <ul>
-        <li><strong>Retrieve Official Transfer Syllabi &amp; Transcripts (Jan–Feb 2027):</strong> Request the original host-institution transcript and course syllabi for <code>ENVST 999</code>, <code>ENVST 998</code>, <code>BIO 999</code>, and <code>OTHER 999</code>, plus the Hamilton <code>CHEM 120</code> syllabus (confirming general chemistry stoichiometry/equilibrium coverage prior to <code>CHEM 190</code>). If a <code>24/SP</code> course was General Ecology, Biostatistics, or GIS, documented syllabi can immediately unlock dozens of Minor Gap programs.</li>
-        <li><strong>Highest-ROI 2027 Courses (Spring/Summer 2027):</strong> Completing <strong>1) Introductory Statistics / Biostatistics</strong> and <strong>2) General Ecology (with lab/field component)</strong> at an accredited community college or university post-bacc resolves the two dominant bottlenecks across the 61 Minor Transcript Gap programs.</li>
-        <li><strong>Targeted Add-Ons by Shortlist:</strong> Add <strong>Genetics</strong> (18 programs), <strong>General Chemistry II w/ lab</strong> (11 programs), or <strong>GIS / Spatial Analysis</strong> only if your top 15–20 Fall 2028 targets explicitly require them. Avoid Organic Chemistry II / Biochemistry unless targeting the 39 Leveling-Needed physiological/biochemical tracks.</li>
-      </ul>
-
-      <h3>3. Verified GRE General &amp; Subject Strategy (2027)</h3>
-      <p id="pbGreSummary">
-        Across all 213 programs (GRE General &amp; Subject policies only — excluding English-proficiency tests):
-      </p>
-      <ul>
-        <li><strong>GRE General — 173 of 213 (81.2%) Require No GRE:</strong> <strong>160</strong> are <em>Not Required / Waived</em> and <strong>13</strong> are <em>Not Accepted</em> (score-blind). Only <strong>9 programs require GRE General</strong> (LSU RNR, USM Coastal Sciences, TAMUK Range &amp; Wildlife, WVU Wildlife &amp; Fisheries, SIUC Zoology, Michigan State Fisheries &amp; Wildlife, ETH Zurich Biology, ETH Zurich Env. Sciences, METU Marine Biology), while <strong>26</strong> are <em>Optional / Recommended</em> and <strong>5</strong> are <em>Program-Dependent / Unspecified</em>.</li>
-        <li><strong>GRE Subject — 208 of 213 (97.7%) Do Not Require It:</strong> <strong>198</strong> are <em>Not Required</em> and <strong>10</strong> are <em>Not Accepted</em>. Only <strong>3</strong> are <em>Optional / Recommended</em> (Michigan State, Univ. of Oklahoma, Memorial Univ. of Newfoundland), <strong>1</strong> is <em>Unspecified</em>, and <strong>1</strong> (Ben-Gurion Univ. AKIS Ecology &amp; Nature Conservation) still lists a GRE Subject copy on its checklist — confirm in writing with AKIS whether this is waived since ETS discontinued the GRE Biology Subject Test in 2021.</li>
-        <li><strong>2027 Action Rule:</strong> You do <strong>not</strong> need the GRE Subject test. Only schedule the <strong>GRE General Test in June–September 2027</strong> if your final shortlist includes any of the 9 <em>Required</em> programs or if you want a strong Quantitative score to offset a missing math/stats course at one of the 26 <em>Optional / Recommended</em> US departments.</li>
-      </ul>
-
-      <h3>4. Funding Taxonomy &amp; Fall 2028 Application Timeline (20-Month Runway)</h3>
-      <ul>
-        <li><strong>Funding Models (108 Guaranteed/Fellowship + 105 TA/RA):</strong> <strong>Model A1 (36 programs)</strong> provides guaranteed departmental/institutional funding (especially Canadian U15 &amp; select US/EU institutes). <strong>Model A2 (72 programs)</strong> relies on full competitive fellowships (EMJM, Australian RTP, Japan MEXT, Hong Kong MPhil, DAAD, CAPES, SECIHTI). <strong>Model B (105 programs)</strong> funds thesis M.S. students via PI grants (GRAs) or departmental GTAs — advisor matching before applying is essential.</li>
-        <li><strong>Jan–May 2027 (Audit &amp; Remediation):</strong> Secure <code>24/SP</code> transfer syllabi and <code>CHEM 120</code> syllabus; enroll in Statistics/Biostatistics and General Ecology; narrow shortlist to 15–20 programs using the Transcript Fit &amp; GRE filters.</li>
-        <li><strong>Jun–Aug 2027 (Finish Prereqs &amp; Early Fellowships):</strong> Complete summer coursework with A/B+ grades; sit GRE General only if targeting Required/Optional programs; confirm early-opening Model A2 cycles (MEXT embassy/university tracks, Australian RTP Round 1/2, Erasmus Mundus consortium openings).</li>
-        <li><strong>Aug–Nov 2027 (PI Outreach &amp; Job Boards):</strong> Email prospective PIs for Model B and supervisor-matched Model A1/A2 programs with CV, Hamilton + 2027 coursework summary, and specific research fit; monitor <strong>Texas A&amp;M Natural Resources Job Board</strong>, <strong>ECOLOG-L</strong>, and <strong>Conservation Job Board</strong>; request written confirmation of any minor prereq waivers/leveling.</li>
-        <li><strong>Oct 2027–Feb 2028 (Fall 2028 Deadlines):</strong> Submit priority Fall 2028 applications, EMJM scholarships, and graduate fellowship nominations before Nov–Jan cutoffs.</li>
-        <li><strong>Feb–Sep 2028 (Interviews, Offers &amp; Matriculation):</strong> Interview with labs, compare net funding packages (stipend minus tuition/fees/health insurance vs. local cost of living), confirm written Year-1 leveling plans if applicable, and matriculate in <strong>Fall 2028</strong>.</li>
-      </ul>
+      <div id="programModalBody"></div>
     </div>
   </div>
 
-  <div class="toast" id="toast"></div>
+  <!-- Backup, Export & Import Modal -->
+  <div class="modal-backdrop" id="backupModal" role="dialog" aria-modal="true" aria-labelledby="backupModalTitle" hidden>
+    <div class="modal modal-medium">
+      <div class="modal-header">
+        <div>
+          <div class="modal-kicker">Browser-Local Persistence • Schema v2</div>
+          <h2 id="backupModalTitle">Backup, Export &amp; Sync Workspace</h2>
+        </div>
+        <button class="close-btn" id="closeBackupModalBtn" type="button" aria-label="Close backup modal">&times;</button>
+      </div>
+      <div id="backupModalBody"></div>
+    </div>
+  </div>
 
-  <script>
-    const REGION_ORDER = [
-      "US East, South & Marine",
-      "US Midwest, West & Mountain",
-      "Canada",
-      "Europe, UK & Erasmus Mundus",
-      "Oceania, Asia, Latin America & Africa-ME"
-    ];
-    const FUNDING_RANK = {
-      "Guaranteed Institutional (Model A1)": 1,
-      "Scholarship / Fellowship (Model A2)": 2,
-      "Typical TA / RA / Grant (Model B)": 3
-    };
-    const FIT_RANK = {
-      "Direct Fit": 1,
-      "Fit w/ Minor Caveat": 2,
-      "Conditional / Leveling": 3
-    };
-    const TRANSCRIPT_FIT_RANK = {
-      "Direct Transcript Fit": 1,
-      "Minor Transcript Gap": 2,
-      "Prerequisite / Leveling Needed": 3
-    };
-    const GRE_RANK = {
-      "Not Accepted": 1,
-      "Not Required / Waived": 2,
-      "Optional / Recommended": 3,
-      "Program-Dependent / Unspecified": 4,
-      "Required": 5
-    };
-    const SEL_RANK = {
-      "Highly Selective": 1,
-      "Selective Flagship": 2,
-      "Broad / Accessible Regional": 3
-    };
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    let allPrograms = [];
-    let activeRegion = "";
-    let starredOnly = false;
-    let viewMode = "cards";
-    let starred = new Set(JSON.parse(localStorage.getItem("eco_masters_starred_v1") || "[]"));
-
-    const el = {
-      regionChips: document.getElementById("regionChips"),
-      searchInput: document.getElementById("searchInput"),
-      transcriptFitSelect: document.getElementById("transcriptFitSelect"),
-      greSelect: document.getElementById("greSelect"),
-      subfieldSelect: document.getElementById("subfieldSelect"),
-      fundingSelect: document.getElementById("fundingSelect"),
-      fitSelect: document.getElementById("fitSelect"),
-      selectivitySelect: document.getElementById("selectivitySelect"),
-      countrySelect: document.getElementById("countrySelect"),
-      sortSelect: document.getElementById("sortSelect"),
-      starredToggle: document.getElementById("starredToggle"),
-      starredCountBtn: document.getElementById("starredCountBtn"),
-      statStarred: document.getElementById("statStarred"),
-      resultsMeta: document.getElementById("resultsMeta"),
-      resultsContainer: document.getElementById("resultsContainer"),
-      resetBtn: document.getElementById("resetBtn"),
-      exportCsvBtn: document.getElementById("exportCsvBtn"),
-      viewCardsBtn: document.getElementById("viewCardsBtn"),
-      viewTableBtn: document.getElementById("viewTableBtn"),
-      guideModal: document.getElementById("guideModal"),
-      openGuideBtn: document.getElementById("openGuideBtn"),
-      closeGuideBtn: document.getElementById("closeGuideBtn"),
-      toast: document.getElementById("toast")
-    };
-
-    function showToast(msg) {
-      el.toast.textContent = msg;
-      el.toast.classList.add("show");
-      clearTimeout(showToast._t);
-      showToast._t = setTimeout(() => el.toast.classList.remove("show"), 2200);
-    }
-
-    function esc(str) {
-      return String(str || "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
-    }
-
-    function fundingBadgeClass(m) {
-      if (m.includes("A1")) return "badge-a1";
-      if (m.includes("A2")) return "badge-a2";
-      return "badge-b";
-    }
-    function fundingShort(m) {
-      if (m.includes("A1")) return "Guaranteed (A1)";
-      if (m.includes("A2")) return "Scholarship / Fellowship (A2)";
-      return "TA / RA / Grant (B)";
-    }
-    function fitBadgeClass(f) {
-      if (f === "Direct Fit") return "badge-direct";
-      if (f === "Fit w/ Minor Caveat") return "badge-caveat";
-      return "badge-level";
-    }
-    function transcriptFitBadgeClass(f) {
-      if (f === "Direct Transcript Fit") return "badge-direct";
-      if (f === "Minor Transcript Gap") return "badge-caveat";
-      return "badge-level";
-    }
-    function greBadgeClass(g) {
-      if (g === "Not Accepted" || g === "Not Required / Waived") return "badge-gre-none";
-      if (g === "Optional / Recommended") return "badge-gre-opt";
-      if (g === "Required") return "badge-gre-req";
-      return "badge-gre-unk";
-    }
-    function greShortLabel(g) {
-      if (g === "Not Required / Waived") return "GRE: Not Required";
-      if (g === "Not Accepted") return "GRE: Not Accepted";
-      if (g === "Optional / Recommended") return "GRE: Optional";
-      if (g === "Required") return "GRE: Required";
-      return "GRE: Program-Dependent";
-    }
-
-    function saveStarred() {
-      localStorage.setItem("eco_masters_starred_v1", JSON.stringify([...starred]));
-      el.starredCountBtn.textContent = starred.size;
-      el.statStarred.textContent = starred.size;
-    }
-
-    function toggleStar(id) {
-      if (starred.has(id)) {
-        starred.delete(id);
-        showToast("Removed from shortlist");
-      } else {
-        starred.add(id);
-        showToast("Saved to shortlist ★");
-      }
-      saveStarred();
-      render();
-    }
-
-    function populateFilters() {
-      const regionCounts = {};
-      allPrograms.forEach(p => { regionCounts[p.region] = (regionCounts[p.region] || 0) + 1; });
-
-      const chipsHtml = [
-        `<button class="chip ${activeRegion === "" ? "active" : ""}" data-region="">All Regions (${allPrograms.length})</button>`,
-        ...REGION_ORDER.map(r =>
-          `<button class="chip ${activeRegion === r ? "active" : ""}" data-region="${esc(r)}">${esc(r)} (${regionCounts[r] || 0})</button>`
-        )
-      ].join("");
-      el.regionChips.innerHTML = chipsHtml;
-
-      const subfields = [...new Set(allPrograms.map(p => p.subfield))].sort();
-      el.subfieldSelect.innerHTML = `<option value="">All Subfields (${subfields.length})</option>` +
-        subfields.map(s => `<option value="${esc(s)}">${esc(s)}</option>`).join("");
-
-      const countries = [...new Set(allPrograms.map(p => p.country))].sort();
-      el.countrySelect.innerHTML = `<option value="">All Countries (${countries.length})</option>` +
-        countries.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join("");
-    }
-
-    function getFiltered() {
-      const q = el.searchInput.value.trim().toLowerCase();
-      const tfit = el.transcriptFitSelect.value;
-      const gre = el.greSelect.value;
-      const subfield = el.subfieldSelect.value;
-      const funding = el.fundingSelect.value;
-      const fit = el.fitSelect.value;
-      const sel = el.selectivitySelect.value;
-      const country = el.countrySelect.value;
-      const sort = el.sortSelect.value;
-
-      let list = allPrograms.filter(p => {
-        if (activeRegion && p.region !== activeRegion) return false;
-        if (tfit && p.transcript_prereq_fit !== tfit) return false;
-        if (gre && p.gre_general_policy !== gre) return false;
-        if (subfield && p.subfield !== subfield) return false;
-        if (funding && p.funding_model !== funding) return false;
-        if (fit && p.prereq_fit !== fit) return false;
-        if (sel && p.selectivity !== sel) return false;
-        if (country && p.country !== country) return false;
-        if (starredOnly && !starred.has(p.id)) return false;
-        if (q) {
-          const matchedStr = (p.transcript_matched_courses || []).join(" ");
-          const missingStr = (p.transcript_missing_prereqs || []).join(" ");
-          const hay = [
-            p.institution, p.program_name, p.department, p.location, p.country,
-            p.region, p.subfield, p.research_focus, p.funding_details,
-            p.prereq_caveats, p.degree, p.transcript_prereq_fit,
-            matchedStr, missingStr, p.transcript_fit_summary,
-            p.gre_general_policy, p.gre_subject_policy, p.gre_details
-          ].join(" ").toLowerCase();
-          const terms = q.split(/\s+/).filter(Boolean);
-          if (!terms.every(t => hay.includes(t))) return false;
-        }
-        return true;
-      });
-
-      if (sort === "transcript_fit") {
-        list.sort((a, b) =>
-          (TRANSCRIPT_FIT_RANK[a.transcript_prereq_fit] - TRANSCRIPT_FIT_RANK[b.transcript_prereq_fit]) ||
-          (GRE_RANK[a.gre_general_policy] - GRE_RANK[b.gre_general_policy]) ||
-          (FUNDING_RANK[a.funding_model] - FUNDING_RANK[b.funding_model]) ||
-          a.institution.localeCompare(b.institution)
-        );
-      } else if (sort === "gre") {
-        list.sort((a, b) =>
-          (GRE_RANK[a.gre_general_policy] - GRE_RANK[b.gre_general_policy]) ||
-          (TRANSCRIPT_FIT_RANK[a.transcript_prereq_fit] - TRANSCRIPT_FIT_RANK[b.transcript_prereq_fit]) ||
-          a.institution.localeCompare(b.institution)
-        );
-      } else if (sort === "funding") {
-        list.sort((a, b) => (FUNDING_RANK[a.funding_model] - FUNDING_RANK[b.funding_model]) || a.institution.localeCompare(b.institution));
-      } else if (sort === "fit") {
-        list.sort((a, b) => (FIT_RANK[a.prereq_fit] - FIT_RANK[b.prereq_fit]) || (FUNDING_RANK[a.funding_model] - FUNDING_RANK[b.funding_model]));
-      } else if (sort === "selectivity") {
-        list.sort((a, b) => (SEL_RANK[a.selectivity] - SEL_RANK[b.selectivity]) || a.institution.localeCompare(b.institution));
-      } else if (sort === "institution") {
-        list.sort((a, b) => a.institution.localeCompare(b.institution));
-      }
-      return list;
-    }
-
-    function render() {
-      const list = getFiltered();
-      el.resultsMeta.innerHTML = `Showing <strong>${list.length}</strong> of ${allPrograms.length} verified programs`;
-
-      if (list.length === 0) {
-        el.resultsContainer.innerHTML = `
-          <div class="empty-state">
-            <h3>No matching programs</h3>
-            <p>Try broadening your search terms or clearing one of the active filters.</p>
-          </div>`;
-        return;
-      }
-
-      if (viewMode === "cards") {
-        el.resultsContainer.innerHTML = `<div class="cards-grid">${list.map(p => {
-          const isStar = starred.has(p.id);
-          const matched = (p.transcript_matched_courses || []).join(", ");
-          const missing = (p.transcript_missing_prereqs || []);
-          const missingHtml = missing.length > 0
-            ? `<span class="missing-pill">${esc(missing.join(", "))}</span>`
-            : `<span>None (verified coursework satisfies stated prerequisites)</span>`;
-          return `
-            <article class="card">
-              <div class="card-top">
-                <div class="card-title-block">
-                  <div class="card-inst">${esc(p.institution)}</div>
-                  <h2 class="card-title">${esc(p.program_name)}</h2>
-                  <div class="card-loc">${esc(p.location)}${p.department ? " • " + esc(p.department) : ""}</div>
-                </div>
-                <button class="star-btn ${isStar ? "starred" : ""}" data-star="${esc(p.id)}" type="button" title="${isStar ? "Remove from shortlist" : "Save to shortlist"}" aria-label="Toggle shortlist">
-                  ${isStar ? "★" : "☆"}
-                </button>
-              </div>
-              <div class="badges">
-                <span class="badge ${fundingBadgeClass(p.funding_model)}">${esc(fundingShort(p.funding_model))}</span>
-                <span class="badge ${transcriptFitBadgeClass(p.transcript_prereq_fit)}">${esc(p.transcript_prereq_fit)}</span>
-                <span class="badge ${greBadgeClass(p.gre_general_policy)}">${esc(greShortLabel(p.gre_general_policy))}</span>
-                <span class="badge ${fitBadgeClass(p.prereq_fit)}">Orgo-1: ${esc(p.prereq_fit)}</span>
-                <span class="badge badge-sel">${esc(p.selectivity)}</span>
-                <span class="badge badge-sub">${esc(p.subfield)}</span>
-              </div>
-              <div class="card-body">
-                <div class="card-field"><strong>Research Focus:</strong> ${esc(p.research_focus)}</div>
-                <div class="card-field"><strong>Funding:</strong> ${esc(p.funding_details)}</div>
-                <div class="card-subbox">
-                  <div><strong>Transcript Prereq Fit:</strong> ${esc(p.transcript_fit_summary)}</div>
-                  <div><strong>Matched Verified Courses:</strong> ${esc(matched || "General science / environmental background")}</div>
-                  <div><strong>Missing Prereqs:</strong> ${missingHtml}</div>
-                  <div class="transfer-note"><strong>Unverified Transfers:</strong> ${esc(p.transcript_unverified_transfers_note)}</div>
-                </div>
-                <div class="card-field"><strong>GRE Policy:</strong> General: <strong>${esc(p.gre_general_policy)}</strong> | Subject: <strong>${esc(p.gre_subject_policy)}</strong> — ${esc(p.gre_details)}</div>
-                <div class="card-field"><strong>Orgo 1 / Legacy Caveats:</strong> ${esc(p.prereq_caveats)}</div>
-                <div class="verified-date">Prereq &amp; GRE verified: ${esc(p.prereq_verified_date || "2026-12-29")}</div>
-              </div>
-              <div class="card-footer">
-                <div class="card-links">
-                  <a class="link-btn link-primary" href="${esc(p.official_url)}" target="_blank" rel="noopener">Program Page ↗</a>
-                  ${p.funding_url ? `<a class="link-btn link-secondary" href="${esc(p.funding_url)}" target="_blank" rel="noopener">Funding Info ↗</a>` : ""}
-                  ${p.prereq_source_url && p.prereq_source_url !== p.official_url ? `<a class="link-btn link-secondary" href="${esc(p.prereq_source_url)}" target="_blank" rel="noopener">Prereq Source ↗</a>` : ""}
-                  ${p.gre_source_url && p.gre_source_url !== p.official_url && p.gre_source_url !== p.prereq_source_url ? `<a class="link-btn link-secondary" href="${esc(p.gre_source_url)}" target="_blank" rel="noopener">GRE Source ↗</a>` : ""}
-                </div>
-                <span class="deg-tag">${esc(p.degree)}${p.instruction ? " • " + esc(p.instruction) : ""}</span>
-              </div>
-            </article>`;
-        }).join("")}</div>`;
-      } else {
-        el.resultsContainer.innerHTML = `
-          <div class="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th>★</th>
-                  <th>Institution &amp; Location</th>
-                  <th>Program</th>
-                  <th>Subfield</th>
-                  <th>Funding Model</th>
-                  <th>Transcript Fit &amp; Missing</th>
-                  <th>GRE Policy</th>
-                  <th>Orgo 1 Fit</th>
-                  <th>Selectivity</th>
-                  <th>Links</th>
-                </tr>
-              </thead>
-              <tbody>
-                ${list.map(p => {
-                  const isStar = starred.has(p.id);
-                  const missing = p.transcript_missing_prereqs || [];
-                  const missingSummary = missing.length > 0
-                    ? `<div style="font-size:0.75rem;color:#991b1b;margin-top:3px;">Missing: ${esc(missing.join(", "))}</div>`
-                    : `<div style="font-size:0.75rem;color:var(--ink-light);margin-top:3px;">No missing prereqs</div>`;
-                  const subjectNote = p.gre_subject_policy && p.gre_subject_policy !== "Not Required"
-                    ? `<div style="font-size:0.75rem;color:var(--ink-muted);margin-top:3px;">Subject: ${esc(p.gre_subject_policy)}</div>`
-                    : "";
-                  return `
-                    <tr>
-                      <td><button class="star-btn ${isStar ? "starred" : ""}" data-star="${esc(p.id)}" type="button" style="width:28px;height:28px;">${isStar ? "★" : "☆"}</button></td>
-                      <td><strong>${esc(p.institution)}</strong><div style="font-size:0.78rem;color:var(--ink-light);">${esc(p.location)}</div></td>
-                      <td><strong>${esc(p.program_name)}</strong><div style="font-size:0.78rem;color:var(--ink-muted);margin-top:2px;">${esc(p.research_focus)}</div></td>
-                      <td><span class="badge badge-sub">${esc(p.subfield)}</span></td>
-                      <td><span class="badge ${fundingBadgeClass(p.funding_model)}">${esc(fundingShort(p.funding_model))}</span></td>
-                      <td><span class="badge ${transcriptFitBadgeClass(p.transcript_prereq_fit)}">${esc(p.transcript_prereq_fit)}</span>${missingSummary}</td>
-                      <td><span class="badge ${greBadgeClass(p.gre_general_policy)}">${esc(p.gre_general_policy)}</span>${subjectNote}</td>
-                      <td><span class="badge ${fitBadgeClass(p.prereq_fit)}">${esc(p.prereq_fit)}</span></td>
-                      <td><span class="badge badge-sel">${esc(p.selectivity)}</span></td>
-                      <td style="white-space:nowrap;">
-                        <a class="link-btn link-primary" href="${esc(p.official_url)}" target="_blank" rel="noopener" style="margin-bottom:4px;">Program ↗</a>
-                        ${p.funding_url ? `<br/><a class="link-btn link-secondary" href="${esc(p.funding_url)}" target="_blank" rel="noopener">Funding ↗</a>` : ""}
-                      </td>
-                    </tr>`;
-                }).join("")}
-              </tbody>
-            </table>
-          </div>`;
-      }
-    }
-
-    function exportCsv() {
-      const list = getFiltered();
-      const cols = [
-        "institution", "program_name", "degree", "location", "country", "region",
-        "subfield", "funding_model", "selectivity", "prereq_fit",
-        "transcript_prereq_fit", "transcript_matched_courses", "transcript_missing_prereqs",
-        "transcript_unverified_transfers_note", "transcript_fit_summary", "prereq_source_url",
-        "gre_general_policy", "gre_subject_policy", "gre_details", "gre_source_url",
-        "research_focus", "funding_details", "prereq_caveats", "official_url", "funding_url"
-      ];
-      const csvCell = v => `"${String(v || "").replace(/"/g, '""')}"`;
-      const rows = [
-        cols.join(","),
-        ...list.map(p => cols.map(c => {
-          const val = Array.isArray(p[c]) ? p[c].join("; ") : p[c];
-          return csvCell(val);
-        }).join(","))
-      ];
-      const blob = new Blob([rows.join("\n")], { type: "text/csv;charset=utf-8;" });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = starredOnly ? "shortlisted_ecology_masters.csv" : "ecology_masters_programs.csv";
-      a.click();
-      URL.revokeObjectURL(url);
-      showToast(`Exported ${list.length} programs to CSV`);
-    }
-
-    // Event bindings
-    el.regionChips.addEventListener("click", e => {
-      const btn = e.target.closest("[data-region]");
-      if (!btn) return;
-      activeRegion = btn.dataset.region;
-      document.querySelectorAll(".chip").forEach(c => c.classList.toggle("active", c.dataset.region === activeRegion));
-      render();
-    });
-
-    el.resultsContainer.addEventListener("click", e => {
-      const btn = e.target.closest("[data-star]");
-      if (btn) toggleStar(btn.dataset.star);
-    });
-
-    [
-      el.searchInput, el.transcriptFitSelect, el.greSelect,
-      el.subfieldSelect, el.fundingSelect, el.fitSelect,
-      el.selectivitySelect, el.countrySelect, el.sortSelect
-    ].forEach(node => node.addEventListener("input", render));
-
-    el.starredToggle.addEventListener("click", () => {
-      starredOnly = !starredOnly;
-      el.starredToggle.classList.toggle("active", starredOnly);
-      render();
-    });
-
-    el.resetBtn.addEventListener("click", () => {
-      activeRegion = "";
-      starredOnly = false;
-      el.starredToggle.classList.remove("active");
-      el.searchInput.value = "";
-      el.transcriptFitSelect.value = "";
-      el.greSelect.value = "";
-      el.subfieldSelect.value = "";
-      el.fundingSelect.value = "";
-      el.fitSelect.value = "";
-      el.selectivitySelect.value = "";
-      el.countrySelect.value = "";
-      el.sortSelect.value = "default";
-      document.querySelectorAll(".chip").forEach(c => c.classList.toggle("active", c.dataset.region === ""));
-      render();
-    });
-
-    el.viewCardsBtn.addEventListener("click", () => {
-      viewMode = "cards";
-      el.viewCardsBtn.classList.add("active");
-      el.viewTableBtn.classList.remove("active");
-      render();
-    });
-    el.viewTableBtn.addEventListener("click", () => {
-      viewMode = "table";
-      el.viewTableBtn.classList.add("active");
-      el.viewCardsBtn.classList.remove("active");
-      render();
-    });
-
-    el.exportCsvBtn.addEventListener("click", exportCsv);
-
-    el.openGuideBtn.addEventListener("click", () => el.guideModal.classList.add("open"));
-    el.closeGuideBtn.addEventListener("click", () => el.guideModal.classList.remove("open"));
-    el.guideModal.addEventListener("click", e => { if (e.target === el.guideModal) el.guideModal.classList.remove("open"); });
-    document.addEventListener("keydown", e => { if (e.key === "Escape") el.guideModal.classList.remove("open"); });
-
-    // Load data
-    fetch("./programs.json")
-      .then(r => {
-        if (!r.ok) throw new Error("Failed to load programs.json");
-        return r.json();
-      })
-      .then(data => {
-        allPrograms = data;
-        document.getElementById("statTotal").textContent = data.length;
-        document.getElementById("statCountries").textContent = new Set(data.map(p => p.country)).size;
-        document.getElementById("statModelA").textContent = data.filter(p => p.funding_model.includes("Model A")).length;
-        document.getElementById("statTranscriptFit").textContent = data.filter(p => p.transcript_prereq_fit === "Direct Transcript Fit").length;
-        document.getElementById("statNoGre").textContent = data.filter(p =>
-          p.gre_general_policy === "Not Required / Waived" || p.gre_general_policy === "Not Accepted"
-        ).length;
-        document.getElementById("statDirect").textContent = data.filter(p => p.prereq_fit === "Direct Fit").length;
-
-        const pbDirect = data.filter(p => p.transcript_prereq_fit === "Direct Transcript Fit").length;
-        const pbMinor = data.filter(p => p.transcript_prereq_fit === "Minor Transcript Gap").length;
-        const pbLevel = data.filter(p => p.transcript_prereq_fit === "Prerequisite / Leveling Needed").length;
-        const elPbD = document.getElementById("pbDirectCount");
-        const elPbM = document.getElementById("pbMinorCount");
-        const elPbL = document.getElementById("pbLevelCount");
-        if (elPbD) elPbD.textContent = `${pbDirect} Direct Transcript Fit`;
-        if (elPbM) elPbM.textContent = `${pbMinor} Minor Transcript Gap`;
-        if (elPbL) elPbL.textContent = `${pbLevel} Prerequisite / Leveling Needed`;
-
-        saveStarred();
-        populateFilters();
-        render();
-      })
-      .catch(err => {
-        el.resultsContainer.innerHTML = `<div class="empty-state"><h3>Could not load program data</h3><p>${esc(err.message)}</p></div>`;
-      });
-  </script>
+  <script type="module" src="./src/app.js"></script>
 </body>
 </html>
