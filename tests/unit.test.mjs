@@ -161,7 +161,7 @@ test("programs.json satisfies the 213-record, 30-field verified data contract", 
 
 test("src/profile.js encodes ground-truth Hamilton College facts, dataset summary, and exact 15 gap counts", () => {
   assert.equal(APPLICANT_PROFILE.institution, "Hamilton College");
-  assert.equal(APPLICANT_PROFILE.gpa, 3.6);
+  assert.equal(APPLICANT_PROFILE.gpa, 3.6697);
   assert.equal(APPLICANT_PROFILE.totalEarnedUnits, 24.25);
   assert.equal(APPLICANT_PROFILE.hamiltonUnits, 20.25);
   assert.equal(APPLICANT_PROFILE.gpaUnits, 19.25);
