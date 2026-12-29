@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Funded Research Master's Guide — Ecology &amp; Life Sciences</title>
+  <meta name="description" content="213 verified, funded thesis-based Master's programs worldwide in ecological systems, wildlife biology, marine science, zoology, entomology, and organismal life sciences." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f8f6f1;
+      --surface: #ffffff;
+      --surface-subtle: #f2efe8;
+      --ink: #1a241e;
+      --ink-muted: #526158;
+      --ink-light: #718077;
+      --border: #e3ded4;
+      --border-strong: #cfc8ba;
+      --forest: #1b4332;
+      --forest-hover: #143326;
+      --moss: #2d6a4f;
+      --sage-bg: #eaf4ee;
+      --sage-text: #1b5e3c;
+      --teal-bg: #e6f4f7;
+      --teal-text: #115e6e;
+      --slate-bg: #eef1f5;
+      --slate-text: #334155;
+      --amber-bg: #fef3c7;
+      --amber-text: #92400e;
+      --rose-bg: #fee2e2;
+      --rose-text: #991b1b;
+      --purple-bg: #f3e8ff;
+      --purple-text: #6b21a8;
+      --star: #d97706;
+      --shadow-sm: 0 1px 2px rgba(26, 36, 30, 0.05);
+      --shadow-md: 0 6px 20px rgba(26, 36, 30, 0.07);
+      --radius: 12px;
+      --radius-sm: 8px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #122c21 0%, #1b4332 52%, #245741 100%);
+      color: #f8f6f1;
+      padding: 2.75rem 1.25rem 2.25rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 85% 15%, rgba(149, 213, 178, 0.14), transparent 48%),
+                  radial-gradient(circle at 12% 90%, rgba(116, 198, 157, 0.10), transparent 45%);
+      pointer-events: none;
+    }
+    .hero-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #b7e4c7;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(183, 228, 199, 0.25);
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.9rem;
+    }
+    .hero h1 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: clamp(1.85rem, 3.8vw, 2.85rem);
+      font-weight: 600;
+      line-height: 1.12;
+      margin: 0 0 0.7rem;
+      letter-spacing: -0.02em;
+    }
+    .hero-sub {
+      max-width: 780px;
+      font-size: 1.02rem;
+      color: #dcece2;
+      margin: 0 0 1.4rem;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      margin-bottom: 1.75rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 0.6rem 1.05rem;
+      border-radius: 9px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.15s ease;
+    }
+    .btn-primary {
+      background: #f8f6f1;
+      color: var(--forest);
+    }
+    .btn-primary:hover {
+      background: #ffffff;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+    }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.1);
+      color: #f8f6f1;
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+    .btn-ghost:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+    .btn-outline {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+    .btn-outline:hover {
+      background: var(--surface-subtle);
+      border-color: var(--forest);
+    }
+    .btn-sm {
+      padding: 0.42rem 0.75rem;
+      font-size: 0.8rem;
+      border-radius: 7px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+      gap: 0.75rem;
+    }
+    .stat-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 0.85rem 1rem;
+      backdrop-filter: blur(6px);
+    }
+    .stat-num {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.6rem;
+      font-weight: 600;
+      line-height: 1.1;
+      color: #ffffff;
+    }
+    .stat-label {
+      font-size: 0.78rem;
+      color: #c8e6d5;
+      margin-top: 0.2rem;
+    }
+
+    /* Main Layout */
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 1.25rem;
+    }
+
+    /* Sticky Filter Panel */
+    .controls-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.1rem;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 1.25rem;
+    }
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-bottom: 0.85rem;
+    }
+    .search-box {
+      flex: 1 1 280px;
+      position: relative;
+    }
+    .search-box svg {
+      position: absolute;
+      left: 0.85rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--ink-light);
+      pointer-events: none;
+    }
+    .search-box input {
+      width: 100%;
+      padding: 0.68rem 0.9rem 0.68rem 2.55rem;
+      font-family: inherit;
+      font-size: 0.94rem;
+      color: var(--ink);
+      background: var(--bg);
+      border: 1px solid var(--border-strong);
+      border-radius: 9px;
+      outline: none;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    .search-box input:focus {
+      border-color: var(--moss);
+      background: #fff;
+      box-shadow: 0 0 0 3px rgba(45, 106, 79, 0.12);
+    }
+
+    .filters-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 0.6rem;
+    }
+    .filter-group label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      margin-bottom: 0.25rem;
+    }
+    .filter-group select {
+      width: 100%;
+      padding: 0.5rem 0.65rem;
+      font-family: inherit;
+      font-size: 0.85rem;
+      color: var(--ink);
+      background: var(--bg);
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      outline: none;
+      cursor: pointer;
+    }
+    .filter-group select:focus {
+      border-color: var(--moss);
+      background: #fff;
+    }
+
+    .toolbar-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-top: 0.9rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--border);
+    }
+    .results-meta {
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+    }
+    .results-meta strong { color: var(--ink); }
+    .toolbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .pill-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.42rem 0.78rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-muted);
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .pill-toggle:hover { border-color: var(--forest); color: var(--ink); }
+    .pill-toggle.active {
+      background: #fef3c7;
+      border-color: #f59e0b;
+      color: #92400e;
+    }
+    .view-switch {
+      display: inline-flex;
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .view-switch button {
+      border: none;
+      background: var(--surface);
+      color: var(--ink-muted);
+      padding: 0.4rem 0.72rem;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .view-switch button.active {
+      background: var(--forest);
+      color: #fff;
+    }
+
+    /* Quick Region Chips */
+    .region-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 1rem;
+    }
+    .chip {
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 500;
+      padding: 0.38rem 0.75rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-muted);
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .chip:hover { border-color: var(--moss); color: var(--ink); }
+    .chip.active {
+      background: var(--forest);
+      border-color: var(--forest);
+      color: #fff;
+    }
+
+    /* Cards Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(365px, 1fr));
+      gap: 1rem;
+    }
+    @media (max-width: 440px) {
+      .cards-grid { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--border-strong);
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.6rem;
+    }
+    .card-title-block { min-width: 0; }
+    .card-inst {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--moss);
+      margin-bottom: 0.15rem;
+    }
+    .card-title {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.12rem;
+      font-weight: 600;
+      line-height: 1.25;
+      margin: 0;
+      color: var(--ink);
+    }
+    .card-loc {
+      font-size: 0.8rem;
+      color: var(--ink-light);
+      margin-top: 0.2rem;
+    }
+    .star-btn {
+      flex-shrink: 0;
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink-light);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .star-btn:hover { border-color: #f59e0b; color: var(--star); }
+    .star-btn.starred {
+      background: #fef3c7;
+      border-color: #f59e0b;
+      color: var(--star);
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 0.22rem 0.55rem;
+      border-radius: 6px;
+      line-height: 1.2;
+    }
+    .badge-a1 { background: var(--sage-bg); color: var(--sage-text); }
+    .badge-a2 { background: var(--teal-bg); color: var(--teal-text); }
+    .badge-b  { background: var(--slate-bg); color: var(--slate-text); }
+    .badge-direct { background: #dcfce7; color: #166534; }
+    .badge-caveat { background: var(--amber-bg); color: var(--amber-text); }
+    .badge-level  { background: var(--rose-bg); color: var(--rose-text); }
+    .badge-sel    { background: var(--surface-subtle); color: var(--ink-muted); }
+    .badge-sub    { background: var(--purple-bg); color: var(--purple-text); }
+
+    .card-body {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      font-size: 0.855rem;
+      color: var(--ink-muted);
+      flex: 1;
+    }
+    .card-field strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+    .card-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding-top: 0.7rem;
+      border-top: 1px solid var(--border);
+      margin-top: auto;
+    }
+    .card-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+    .link-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 0.79rem;
+      font-weight: 600;
+      padding: 0.38rem 0.7rem;
+      border-radius: 7px;
+      text-decoration: none;
+      transition: all 0.15s;
+    }
+    .link-primary {
+      background: var(--forest);
+      color: #fff;
+    }
+    .link-primary:hover { background: var(--forest-hover); }
+    .link-secondary {
+      background: var(--surface-subtle);
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+    .link-secondary:hover { border-color: var(--forest); color: var(--forest); }
+    .deg-tag {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--ink-light);
+    }
+
+    /* Table View */
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow-x: auto;
+      box-shadow: var(--shadow-sm);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+    }
+    th {
+      text-align: left;
+      padding: 0.75rem 0.85rem;
+      background: var(--surface-subtle);
+      color: var(--ink-muted);
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      border-bottom: 1px solid var(--border-strong);
+      white-space: nowrap;
+    }
+    td {
+      padding: 0.72rem 0.85rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tr:hover td { background: #faf9f6; }
+
+    /* Empty State */
+    .empty-state {
+      text-align: center;
+      padding: 3.5rem 1.5rem;
+      background: var(--surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius);
+      color: var(--ink-muted);
+    }
+    .empty-state h3 {
+      font-family: 'Fraunces', Georgia, serif;
+      color: var(--ink);
+      margin: 0 0 0.4rem;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(18, 44, 33, 0.55);
+      backdrop-filter: blur(3px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      z-index: 1000;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: var(--surface);
+      border-radius: 14px;
+      max-width: 720px;
+      width: 100%;
+      max-height: 86vh;
+      overflow-y: auto;
+      padding: 1.5rem 1.65rem;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+    }
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .modal-header h2 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 1.35rem;
+      margin: 0;
+      color: var(--forest);
+    }
+    .close-btn {
+      border: none;
+      background: var(--surface-subtle);
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      color: var(--ink);
+    }
+    .modal h3 {
+      font-size: 0.96rem;
+      color: var(--forest);
+      margin: 1.1rem 0 0.35rem;
+    }
+    .modal p, .modal li {
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+    .modal ul { padding-left: 1.2rem; margin: 0.3rem 0; }
+    .modal li { margin-bottom: 0.35rem; }
+
+    footer {
+      max-width: 1240px;
+      margin: 2rem auto 3rem;
+      padding: 1.25rem;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--ink-light);
+      border-top: 1px solid var(--border);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 1.25rem;
+      right: 1.25rem;
+      background: var(--forest);
+      color: #fff;
+      padding: 0.65rem 1rem;
+      border-radius: 9px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+      opacity: 0;
+      transform: translateY(8px);
+      transition: all 0.2s ease;
+      pointer-events: none;
+      z-index: 1100;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-kicker">Worldwide Research Directory • Verified Dec 2026</div>
+      <h1>Funded Research Master's Programs in Ecology &amp; Life Sciences</h1>
+      <p class="hero-sub">
+        An exhaustive, interactive directory of <strong>213 thesis-based M.S., M.Sc., M.Res., M.Phil., and Erasmus Mundus</strong> programs in ecological systems, wildlife, marine, and animal research—tailored for an Environmental Science major, Biology minor, and Chemistry through Organic Chemistry 1.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="./Funded_Research_Masters_Ecology_Life_Sciences_Guide.pdf" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download Full 104-Page PDF Guide
+        </a>
+        <button class="btn btn-ghost" id="openGuideBtn" type="button">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          Funding &amp; Orgo 1 Application Playbook
+        </button>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-num" id="statTotal">213</div>
+          <div class="stat-label">Verified Thesis Programs</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" id="statCountries">31</div>
+          <div class="stat-label">Countries &amp; Jurisdictions</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" id="statModelA">108</div>
+          <div class="stat-label">Guaranteed / Full-Fellowship</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" id="statDirect">141</div>
+          <div class="stat-label">Direct Orgo-1 Fits</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" id="statStarred">0</div>
+          <div class="stat-label">Saved to Your Shortlist</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="region-chips" id="regionChips" aria-label="Quick region filter"></div>
+
+    <section class="controls-wrap" aria-label="Search and filters">
+      <div class="search-row">
+        <div class="search-box">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="searchInput" type="search" placeholder="Search university, animal/topic (e.g. carnivore, marine, avian, entomology, genetics), country, or funding..." autocomplete="off" />
+        </div>
+        <button class="btn btn-outline btn-sm" id="resetBtn" type="button">Reset Filters</button>
+      </div>
+
+      <div class="filters-grid">
+        <div class="filter-group">
+          <label for="subfieldSelect">Research Subfield</label>
+          <select id="subfieldSelect"><option value="">All Subfields (7)</option></select>
+        </div>
+        <div class="filter-group">
+          <label for="fundingSelect">Funding Model</label>
+          <select id="fundingSelect">
+            <option value="">All Funding Models</option>
+            <option value="Guaranteed Institutional (Model A1)">Guaranteed Institutional (A1)</option>
+            <option value="Scholarship / Fellowship (Model A2)">Full Scholarship / Fellowship (A2)</option>
+            <option value="Typical TA / RA / Grant (Model B)">Typical TA / RA / Grant (B)</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="fitSelect">Orgo 1 Prerequisite Fit</label>
+          <select id="fitSelect">
+            <option value="">All Fit Levels</option>
+            <option value="Direct Fit">Direct Fit (No extra chem)</option>
+            <option value="Fit w/ Minor Caveat">Fit w/ Minor Caveat</option>
+            <option value="Conditional / Leveling">Conditional / Leveling</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="selectivitySelect">Selectivity Tier</label>
+          <select id="selectivitySelect">
+            <option value="">All Tiers</option>
+            <option value="Highly Selective">Highly Selective</option>
+            <option value="Selective Flagship">Selective Flagship</option>
+            <option value="Broad / Accessible Regional">Broad / Accessible Regional</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="countrySelect">Country</label>
+          <select id="countrySelect"><option value="">All Countries</option></select>
+        </div>
+        <div class="filter-group">
+          <label for="sortSelect">Sort By</label>
+          <select id="sortSelect">
+            <option value="default">Directory Order (Region)</option>
+            <option value="funding">Strongest Funding First</option>
+            <option value="fit">Direct Orgo-1 Fit First</option>
+            <option value="selectivity">Highest Selectivity First</option>
+            <option value="institution">Institution (A → Z)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="toolbar-row">
+        <div class="results-meta" id="resultsMeta">Loading programs...</div>
+        <div class="toolbar-actions">
+          <button class="pill-toggle" id="starredToggle" type="button">★ Shortlist Only (<span id="starredCountBtn">0</span>)</button>
+          <button class="btn btn-outline btn-sm" id="exportCsvBtn" type="button" title="Export currently shown programs to CSV">Export CSV</button>
+          <div class="view-switch" role="group" aria-label="View mode">
+            <button id="viewCardsBtn" class="active" type="button">Cards</button>
+            <button id="viewTableBtn" type="button">Table</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="resultsContainer" aria-live="polite"></section>
+  </main>
+
+  <footer>
+    <p>
+      Hands-on ecological, wildlife, marine, entomology &amp; organismal research master's programs only (policy &amp; coursework-only degrees excluded).<br />
+      Stipend rates, fellowship cycles, and admission deadlines update annually — always verify current-cycle details via each program's official link.
+    </p>
+  </footer>
+
+  <!-- Playbook Modal -->
+  <div class="modal-backdrop" id="guideModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="modalTitle">Funding &amp; Application Playbook</h2>
+        <button class="close-btn" id="closeGuideBtn" type="button" aria-label="Close">&times;</button>
+      </div>
+      <h3>1. How Funding Works in Ecology &amp; Wildlife Master's</h3>
+      <p>Unlike professional master's degrees (M.E.M., M.P.S.), you should rarely pay out-of-pocket for a thesis-based M.S./M.Sc. in ecology, wildlife, marine, or organismal biology:</p>
+      <ul>
+        <li><strong>Guaranteed Institutional (Model A1):</strong> Departmental or university-wide minimum funding guarantees (common at top Canadian U15 universities and select US/European institutes) combining stipends, tuition waivers, and TA/RA support.</li>
+        <li><strong>Full Scholarship / Fellowship (Model A2):</strong> Dedicated full-funding programs like Erasmus Mundus Joint Masters (EMJM), Australian RTP, Japan MEXT, Hong Kong MPhil studentships, DAAD, CAPES, SECIHTI, and UK scholarships.</li>
+        <li><strong>Typical TA / RA / Grant (Model B):</strong> The standard US land-grant and R1 model — individual professors (PIs) fund thesis M.S. students via Research Assistantships (GRAs) from NSF/USGS/state wildlife grants or departmental Teaching Assistantships (GTAs).</li>
+      </ul>
+      <h3>2. The Golden Rule: Email Professors Before Applying</h3>
+      <ul>
+        <li>For Model B (and many Canadian/Australian) programs, admissions depend on matching with a faculty advisor who has an active grant or open lab seat.</li>
+        <li>Reach out in <strong>August–November</strong> (for Fall admission) with a short, tailored email: your background, why their specific research system excites you, and a CV attached.</li>
+        <li>Watch funded graduate assistantship job boards: <strong>Texas A&amp;M Natural Resources Job Board</strong>, <strong>ECOLOG-L</strong> (ESA), and <strong>Conservation Job Board</strong>.</li>
+      </ul>
+      <h3>3. Chemistry (Orgo 1) Prerequisite Strategy</h3>
+      <ul>
+        <li><strong>Direct Fit (141 programs):</strong> Wildlife, ecology, marine, forestry, and entomology tracks rarely require Orgo 2 or Biochemistry.</li>
+        <li><strong>Fit w/ Minor Caveat (63 programs):</strong> Some departments recommend genetics, cell biology, or a second semester of organic/biochem depending on the lab — confirm directly with your prospective advisor.</li>
+        <li><strong>Conditional / Leveling (9 programs):</strong> Programs where physiological/animal science tracks may allow Year-1 leveling coursework if needed.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const REGION_ORDER = [
+      "US East, South & Marine",
+      "US Midwest, West & Mountain",
+      "Canada",
+      "Europe, UK & Erasmus Mundus",
+      "Oceania, Asia, Latin America & Africa-ME"
+    ];
+    const FUNDING_RANK = {
+      "Guaranteed Institutional (Model A1)": 1,
+      "Scholarship / Fellowship (Model A2)": 2,
+      "Typical TA / RA / Grant (Model B)": 3
+    };
+    const FIT_RANK = {
+      "Direct Fit": 1,
+      "Fit w/ Minor Caveat": 2,
+      "Conditional / Leveling": 3
+    };
+    const SEL_RANK = {
+      "Highly Selective": 1,
+      "Selective Flagship": 2,
+      "Broad / Accessible Regional": 3
+    };
+
+    let allPrograms = [];
+    let activeRegion = "";
+    let starredOnly = false;
+    let viewMode = "cards";
+    let starred = new Set(JSON.parse(localStorage.getItem("eco_masters_starred_v1") || "[]"));
+
+    const el = {
+      regionChips: document.getElementById("regionChips"),
+      searchInput: document.getElementById("searchInput"),
+      subfieldSelect: document.getElementById("subfieldSelect"),
+      fundingSelect: document.getElementById("fundingSelect"),
+      fitSelect: document.getElementById("fitSelect"),
+      selectivitySelect: document.getElementById("selectivitySelect"),
+      countrySelect: document.getElementById("countrySelect"),
+      sortSelect: document.getElementById("sortSelect"),
+      starredToggle: document.getElementById("starredToggle"),
+      starredCountBtn: document.getElementById("starredCountBtn"),
+      statStarred: document.getElementById("statStarred"),
+      resultsMeta: document.getElementById("resultsMeta"),
+      resultsContainer: document.getElementById("resultsContainer"),
+      resetBtn: document.getElementById("resetBtn"),
+      exportCsvBtn: document.getElementById("exportCsvBtn"),
+      viewCardsBtn: document.getElementById("viewCardsBtn"),
+      viewTableBtn: document.getElementById("viewTableBtn"),
+      guideModal: document.getElementById("guideModal"),
+      openGuideBtn: document.getElementById("openGuideBtn"),
+      closeGuideBtn: document.getElementById("closeGuideBtn"),
+      toast: document.getElementById("toast")
+    };
+
+    function showToast(msg) {
+      el.toast.textContent = msg;
+      el.toast.classList.add("show");
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => el.toast.classList.remove("show"), 2200);
+    }
+
+    function esc(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function fundingBadgeClass(m) {
+      if (m.includes("A1")) return "badge-a1";
+      if (m.includes("A2")) return "badge-a2";
+      return "badge-b";
+    }
+    function fundingShort(m) {
+      if (m.includes("A1")) return "Guaranteed (A1)";
+      if (m.includes("A2")) return "Scholarship / Fellowship (A2)";
+      return "TA / RA / Grant (B)";
+    }
+    function fitBadgeClass(f) {
+      if (f === "Direct Fit") return "badge-direct";
+      if (f === "Fit w/ Minor Caveat") return "badge-caveat";
+      return "badge-level";
+    }
+
+    function saveStarred() {
+      localStorage.setItem("eco_masters_starred_v1", JSON.stringify([...starred]));
+      el.starredCountBtn.textContent = starred.size;
+      el.statStarred.textContent = starred.size;
+    }
+
+    function toggleStar(id) {
+      if (starred.has(id)) {
+        starred.delete(id);
+        showToast("Removed from shortlist");
+      } else {
+        starred.add(id);
+        showToast("Saved to shortlist ★");
+      }
+      saveStarred();
+      render();
+    }
+
+    function populateFilters() {
+      // Region chips
+      const regionCounts = {};
+      allPrograms.forEach(p => { regionCounts[p.region] = (regionCounts[p.region] || 0) + 1; });
+
+      const chipsHtml = [
+        `<button class="chip ${activeRegion === "" ? "active" : ""}" data-region="">All Regions (${allPrograms.length})</button>`,
+        ...REGION_ORDER.map(r =>
+          `<button class="chip ${activeRegion === r ? "active" : ""}" data-region="${esc(r)}">${esc(r)} (${regionCounts[r] || 0})</button>`
+        )
+      ].join("");
+      el.regionChips.innerHTML = chipsHtml;
+
+      // Subfields
+      const subfields = [...new Set(allPrograms.map(p => p.subfield))].sort();
+      el.subfieldSelect.innerHTML = `<option value="">All Subfields (${subfields.length})</option>` +
+        subfields.map(s => `<option value="${esc(s)}">${esc(s)}</option>`).join("");
+
+      // Countries
+      const countries = [...new Set(allPrograms.map(p => p.country))].sort();
+      el.countrySelect.innerHTML = `<option value="">All Countries (${countries.length})</option>` +
+        countries.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join("");
+    }
+
+    function getFiltered() {
+      const q = el.searchInput.value.trim().toLowerCase();
+      const subfield = el.subfieldSelect.value;
+      const funding = el.fundingSelect.value;
+      const fit = el.fitSelect.value;
+      const sel = el.selectivitySelect.value;
+      const country = el.countrySelect.value;
+      const sort = el.sortSelect.value;
+
+      let list = allPrograms.filter(p => {
+        if (activeRegion && p.region !== activeRegion) return false;
+        if (subfield && p.subfield !== subfield) return false;
+        if (funding && p.funding_model !== funding) return false;
+        if (fit && p.prereq_fit !== fit) return false;
+        if (sel && p.selectivity !== sel) return false;
+        if (country && p.country !== country) return false;
+        if (starredOnly && !starred.has(p.id)) return false;
+        if (q) {
+          const hay = `${p.institution} ${p.program_name} ${p.department} ${p.location} ${p.country} ${p.region} ${p.subfield} ${p.research_focus} ${p.funding_details} ${p.prereq_caveats} ${p.degree}`.toLowerCase();
+          const terms = q.split(/\s+/).filter(Boolean);
+          if (!terms.every(t => hay.includes(t))) return false;
+        }
+        return true;
+      });
+
+      if (sort === "funding") {
+        list.sort((a, b) => (FUNDING_RANK[a.funding_model] - FUNDING_RANK[b.funding_model]) || a.institution.localeCompare(b.institution));
+      } else if (sort === "fit") {
+        list.sort((a, b) => (FIT_RANK[a.prereq_fit] - FIT_RANK[b.prereq_fit]) || (FUNDING_RANK[a.funding_model] - FUNDING_RANK[b.funding_model]));
+      } else if (sort === "selectivity") {
+        list.sort((a, b) => (SEL_RANK[a.selectivity] - SEL_RANK[b.selectivity]) || a.institution.localeCompare(b.institution));
+      } else if (sort === "institution") {
+        list.sort((a, b) => a.institution.localeCompare(b.institution));
+      }
+      return list;
+    }
+
+    function render() {
+      const list = getFiltered();
+      el.resultsMeta.innerHTML = `Showing <strong>${list.length}</strong> of ${allPrograms.length} verified programs`;
+
+      if (list.length === 0) {
+        el.resultsContainer.innerHTML = `
+          <div class="empty-state">
+            <h3>No matching programs</h3>
+            <p>Try broadening your search terms or clearing one of the active filters.</p>
+          </div>`;
+        return;
+      }
+
+      if (viewMode === "cards") {
+        el.resultsContainer.innerHTML = `<div class="cards-grid">${list.map(p => {
+          const isStar = starred.has(p.id);
+          return `
+            <article class="card">
+              <div class="card-top">
+                <div class="card-title-block">
+                  <div class="card-inst">${esc(p.institution)}</div>
+                  <h2 class="card-title">${esc(p.program_name)}</h2>
+                  <div class="card-loc">${esc(p.location)}${p.department ? " • " + esc(p.department) : ""}</div>
+                </div>
+                <button class="star-btn ${isStar ? "starred" : ""}" data-star="${esc(p.id)}" type="button" title="${isStar ? "Remove from shortlist" : "Save to shortlist"}" aria-label="Toggle shortlist">
+                  ${isStar ? "★" : "☆"}
+                </button>
+              </div>
+              <div class="badges">
+                <span class="badge ${fundingBadgeClass(p.funding_model)}">${esc(fundingShort(p.funding_model))}</span>
+                <span class="badge ${fitBadgeClass(p.prereq_fit)}">${esc(p.prereq_fit)}</span>
+                <span class="badge badge-sel">${esc(p.selectivity)}</span>
+                <span class="badge badge-sub">${esc(p.subfield)}</span>
+              </div>
+              <div class="card-body">
+                <div class="card-field"><strong>Research Focus:</strong> ${esc(p.research_focus)}</div>
+                <div class="card-field"><strong>Funding:</strong> ${esc(p.funding_details)}</div>
+                <div class="card-field"><strong>Orgo 1 / Prereq Fit:</strong> ${esc(p.prereq_caveats)}</div>
+              </div>
+              <div class="card-footer">
+                <div class="card-links">
+                  <a class="link-btn link-primary" href="${esc(p.official_url)}" target="_blank" rel="noopener">Program Page ↗</a>
+                  ${p.funding_url ? `<a class="link-btn link-secondary" href="${esc(p.funding_url)}" target="_blank" rel="noopener">Funding Info ↗</a>` : ""}
+                </div>
+                <span class="deg-tag">${esc(p.degree)}${p.instruction ? " • " + esc(p.instruction) : ""}</span>
+              </div>
+            </article>`;
+        }).join("")}</div>`;
+      } else {
+        el.resultsContainer.innerHTML = `
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>★</th>
+                  <th>Institution &amp; Location</th>
+                  <th>Program</th>
+                  <th>Subfield</th>
+                  <th>Funding Model</th>
+                  <th>Orgo 1 Fit</th>
+                  <th>Selectivity</th>
+                  <th>Links</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${list.map(p => {
+                  const isStar = starred.has(p.id);
+                  return `
+                    <tr>
+                      <td><button class="star-btn ${isStar ? "starred" : ""}" data-star="${esc(p.id)}" type="button" style="width:28px;height:28px;">${isStar ? "★" : "☆"}</button></td>
+                      <td><strong>${esc(p.institution)}</strong><div style="font-size:0.78rem;color:var(--ink-light);">${esc(p.location)}</div></td>
+                      <td><strong>${esc(p.program_name)}</strong><div style="font-size:0.78rem;color:var(--ink-muted);margin-top:2px;">${esc(p.research_focus)}</div></td>
+                      <td><span class="badge badge-sub">${esc(p.subfield)}</span></td>
+                      <td><span class="badge ${fundingBadgeClass(p.funding_model)}">${esc(fundingShort(p.funding_model))}</span></td>
+                      <td><span class="badge ${fitBadgeClass(p.prereq_fit)}">${esc(p.prereq_fit)}</span></td>
+                      <td><span class="badge badge-sel">${esc(p.selectivity)}</span></td>
+                      <td style="white-space:nowrap;">
+                        <a class="link-btn link-primary" href="${esc(p.official_url)}" target="_blank" rel="noopener" style="margin-bottom:4px;">Program ↗</a>
+                        ${p.funding_url ? `<br/><a class="link-btn link-secondary" href="${esc(p.funding_url)}" target="_blank" rel="noopener">Funding ↗</a>` : ""}
+                      </td>
+                    </tr>`;
+                }).join("")}
+              </tbody>
+            </table>
+          </div>`;
+      }
+    }
+
+    function exportCsv() {
+      const list = getFiltered();
+      const cols = ["institution", "program_name", "degree", "location", "country", "region", "subfield", "funding_model", "selectivity", "prereq_fit", "research_focus", "funding_details", "prereq_caveats", "official_url", "funding_url"];
+      const csvCell = v => `"${String(v || "").replace(/"/g, '""')}"`;
+      const rows = [cols.join(","), ...list.map(p => cols.map(c => csvCell(p[c])).join(","))];
+      const blob = new Blob([rows.join("\n")], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = starredOnly ? "shortlisted_ecology_masters.csv" : "ecology_masters_programs.csv";
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast(`Exported ${list.length} programs to CSV`);
+    }
+
+    // Event bindings
+    el.regionChips.addEventListener("click", e => {
+      const btn = e.target.closest("[data-region]");
+      if (!btn) return;
+      activeRegion = btn.dataset.region;
+      document.querySelectorAll(".chip").forEach(c => c.classList.toggle("active", c.dataset.region === activeRegion));
+      render();
+    });
+
+    el.resultsContainer.addEventListener("click", e => {
+      const btn = e.target.closest("[data-star]");
+      if (btn) toggleStar(btn.dataset.star);
+    });
+
+    [el.searchInput, el.subfieldSelect, el.fundingSelect, el.fitSelect, el.selectivitySelect, el.countrySelect, el.sortSelect]
+      .forEach(node => node.addEventListener("input", render));
+
+    el.starredToggle.addEventListener("click", () => {
+      starredOnly = !starredOnly;
+      el.starredToggle.classList.toggle("active", starredOnly);
+      render();
+    });
+
+    el.resetBtn.addEventListener("click", () => {
+      activeRegion = "";
+      starredOnly = false;
+      el.starredToggle.classList.remove("active");
+      el.searchInput.value = "";
+      el.subfieldSelect.value = "";
+      el.fundingSelect.value = "";
+      el.fitSelect.value = "";
+      el.selectivitySelect.value = "";
+      el.countrySelect.value = "";
+      el.sortSelect.value = "default";
+      document.querySelectorAll(".chip").forEach(c => c.classList.toggle("active", c.dataset.region === ""));
+      render();
+    });
+
+    el.viewCardsBtn.addEventListener("click", () => {
+      viewMode = "cards";
+      el.viewCardsBtn.classList.add("active");
+      el.viewTableBtn.classList.remove("active");
+      render();
+    });
+    el.viewTableBtn.addEventListener("click", () => {
+      viewMode = "table";
+      el.viewTableBtn.classList.add("active");
+      el.viewCardsBtn.classList.remove("active");
+      render();
+    });
+
+    el.exportCsvBtn.addEventListener("click", exportCsv);
+
+    el.openGuideBtn.addEventListener("click", () => el.guideModal.classList.add("open"));
+    el.closeGuideBtn.addEventListener("click", () => el.guideModal.classList.remove("open"));
+    el.guideModal.addEventListener("click", e => { if (e.target === el.guideModal) el.guideModal.classList.remove("open"); });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") el.guideModal.classList.remove("open"); });
+
+    // Load data
+    fetch("./programs.json")
+      .then(r => {
+        if (!r.ok) throw new Error("Failed to load programs.json");
+        return r.json();
+      })
+      .then(data => {
+        allPrograms = data;
+        document.getElementById("statTotal").textContent = data.length;
+        document.getElementById("statModelA").textContent = data.filter(p => p.funding_model.includes("Model A")).length;
+        document.getElementById("statDirect").textContent = data.filter(p => p.prereq_fit === "Direct Fit").length;
+        saveStarred();
+        populateFilters();
+        render();
+      })
+      .catch(err => {
+        el.resultsContainer.innerHTML = `<div class="empty-state"><h3>Could not load program data</h3><p>${esc(err.message)}</p></div>`;
+      });
+  </script>
+</body>
+</html>
